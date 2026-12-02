@@ -1,0 +1,10 @@
+{
+  "slug": "scan-chain-registers",
+  "title": "Scan Chain Register Bank",
+  "columns": [
+    "Shift",
+    "Register (hex)",
+    "Serial out"
+  ],
+  "sampleCount": 8
+}
